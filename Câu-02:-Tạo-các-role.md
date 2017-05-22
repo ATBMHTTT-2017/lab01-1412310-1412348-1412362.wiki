@@ -1,4 +1,4 @@
-Câu 02: Tạo các role #ddd# 
+Câu 02: Tạo các role #ddd
 Như mô tả trong bài tập thì yêu cầu là tạo ra 5 role tương ứng. Thế nên trong câu 02 tôi thực hiện tạo 5 role tương ứng với 5 loại nhóm người dùng là: giám đốc, trường phòng, trưởng chi nhánh, trưởng dự án, nhân viên bằng cầu lệnh:
 Cú pháp: CREATE ROLE [Tên role mình muốn tạo];
 Các role nhóm đã tạo:
