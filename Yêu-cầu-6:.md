@@ -1,4 +1,4 @@
-6.	Yêu cầu 6: Tất cả nhân viên bình thường (trừ trưởng phòng, trưởng chi nhánh và các trưởng dự
+Yêu cầu 6: Tất cả nhân viên bình thường (trừ trưởng phòng, trưởng chi nhánh và các trưởng dự
 án) chỉ được phép xem thông tin nhân viên trong phòng của mình, chỉ được xem
 lương của bản thân (VPD)
 Giải pháp:
