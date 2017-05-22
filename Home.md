@@ -1,1 +1,6 @@
-Welcome to the lab01-1412310-1412348-1412362 wiki!
+TÀI LIỆU BÁO CÁO BÀI TẬP 1.
+
+Một vài lời: trong suốt quá trình làm bài, nhóm em mất rất nhiều thời gian để cài đặt, tìm hiểu. Nhóm em cài lại Oracle rất nhiều lần. Cùng 1 thao tác, nhóm em làm có khi kết nối có khi không. Túng quẫn đến nỗi chúng em cài chống lên nhiều bảng mà không cần xóa vì nó không cho uninstall trong thu mục deinstall. Với nỗi hoang mang và sợ hãi vì ngày deadline sắp đến, có lúc chúng em gần như bên bờ của sự buông bỏ bài tập. Nhưng vì lý trí không có phép mình làm mọi người thất vọng đặc biết là Cô và Thầy nên chúng em đã đi hỏi rất nhiều nhằm hoàn thành được bài tập. Nhờ sự chỉ giúp tận tình của các bạn xung quang mà chúng em có thể làm được rồi nhanh chóng hoàn thành bài tập. Khi làm gần xong, mở lại tài liệu của cô thì có lẽ chúng em hiểu hơn về các cơ chế bảo mật. Trớ trêu thay, khi đang làm thì ngày dead cùng gần tới, chúng em nỗ lực hoàn thành DAC, VPD nhưng tới OLS thì chưa kịp thời gian để hoàn thành. Thật đáng buốn và hối tiếc. Nhưng chúng em chỉ cho mình tự kiểm điểm bản thân rồi tự nhủ rằng phải nỗ lực hơn nữa trong bài tập 2 và đồ án sắp tới.
+
+Cuối lời, em xin cảm ơn Cô/Thầy và Hiền, Lợi, Tiên, Châu,... đã giúp em/tôi rất nhiều. Xin cảm ơn và chúc sức khỏe.
+Xin kính chào!
