@@ -1,4 +1,6 @@
-6.	Yêu cầu 6
+6.	Yêu cầu 6: Tất cả nhân viên bình thường (trừ trưởng phòng, trưởng chi nhánh và các trưởng dự
+án) chỉ được phép xem thông tin nhân viên trong phòng của mình, chỉ được xem
+lương của bản thân (VPD)
 Giải pháp:
 -	Đầu tiên tạo một view gồm thông tin thông tin của tất cả các nhân viên ( trừ Trưởng Phòng, Trưởng Dự Án, Trưởng Chi Nhánh). Sau đó, viết policy function kiểm tra điều kiện manv trùng với manv của người dùng. Ta đặt policy trên cột LUONG, để chỉ hiện LUONG của người dùng đó thôi, còn số lương của nhân viên khác thì hiện NULL.
 
